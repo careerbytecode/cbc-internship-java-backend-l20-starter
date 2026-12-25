@@ -1,0 +1,59 @@
+[
+ {
+  "no": 11,
+  "title": "slugify('a  b') gives 'a--b' (double dash)",
+  "labels": [
+   "bug",
+   "good first issue"
+  ],
+  "func": "slugify",
+  "taken": false
+ },
+ {
+  "no": 12,
+  "title": "wordCount counts empty words when there are 2 spaces",
+  "labels": [
+   "bug",
+   "good first issue"
+  ],
+  "func": "wordCount",
+  "taken": false
+ },
+ {
+  "no": 13,
+  "title": "truncate gives a text longer than the limit",
+  "labels": [
+   "bug",
+   "good first issue"
+  ],
+  "func": "truncate",
+  "taken": false
+ },
+ {
+  "no": 9,
+  "title": "Add a function to count sentences",
+  "labels": [
+   "feature"
+  ],
+  "func": "",
+  "taken": false
+ },
+ {
+  "no": 7,
+  "title": "Translate the README to Spanish",
+  "labels": [
+   "docs"
+  ],
+  "func": "",
+  "taken": true
+ },
+ {
+  "no": 4,
+  "title": "Rewrite textkit in Rust",
+  "labels": [
+   "discussion"
+  ],
+  "func": "",
+  "taken": false
+ }
+]

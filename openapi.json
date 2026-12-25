@@ -1,0 +1,140 @@
+{
+ "components": {
+  "securitySchemes": {
+   "key": {
+    "in": "header",
+    "name": "X-API-Key",
+    "type": "apiKey"
+   }
+  }
+ },
+ "info": {
+  "title": "order check app",
+  "version": "3.3"
+ },
+ "openapi": "3.0.3",
+ "paths": {
+  "/": {
+   "get": {
+    "security": [],
+    "summary": "The page: a form and the last answers"
+   }
+  },
+  "/api/answer": {
+   "get": {
+    "security": [],
+    "summary": "One saved answer by its id (400 bad id, 404 no such answer)"
+   }
+  },
+  "/api/batch": {
+   "post": {
+    "security": [
+     {
+      "key": []
+     }
+    ],
+    "summary": "Up to 20 inputs in one call, one answer or the errors for each"
+   }
+  },
+  "/api/docs": {
+   "get": {
+    "security": [],
+    "summary": "Every route of the app, whether it needs the key, what it does"
+   }
+  },
+  "/api/export.csv": {
+   "get": {
+    "security": [
+     {
+      "key": []
+     }
+    ],
+    "summary": "Every answer as a CSV file (opens in any spreadsheet)"
+   }
+  },
+  "/api/predict": {
+   "post": {
+    "security": [
+     {
+      "key": []
+     }
+    ],
+    "summary": "One answer for one JSON input"
+   }
+  },
+  "/api/range": {
+   "get": {
+    "security": [],
+    "summary": "The answers with ids from..to (at most 50 rows)"
+   }
+  },
+  "/api/recent": {
+   "get": {
+    "security": [
+     {
+      "key": []
+     }
+    ],
+    "summary": "The 10 newest answers"
+   }
+  },
+  "/api/search": {
+   "get": {
+    "security": [],
+    "summary": "The newest answers, one label if you ask (limit 1 to 100)"
+   }
+  },
+  "/api/stats": {
+   "get": {
+    "security": [],
+    "summary": "How many answers, how many of each label, the average score"
+   }
+  },
+  "/api/version": {
+   "get": {
+    "security": [],
+    "summary": "The app version and how many feature routes it has"
+   }
+  },
+  "/api/whatif": {
+   "post": {
+    "security": [
+     {
+      "key": []
+     }
+    ],
+    "summary": "Try other values: what your app would answer if one field had other values"
+   }
+  },
+  "/check": {
+   "get": {
+    "security": [],
+    "summary": "The form without JavaScript"
+   }
+  },
+  "/health": {
+   "get": {
+    "security": [],
+    "summary": "Is the app up? (and its version)"
+   }
+  },
+  "/hooks/partner": {
+   "post": {
+    "security": [],
+    "summary": "Signed events from the partner (each event only once)"
+   }
+  },
+  "/metrics": {
+   "get": {
+    "security": [],
+    "summary": "Requests, errors, slowest call"
+   }
+  },
+  "/ready": {
+   "get": {
+    "security": [],
+    "summary": "Can the app do its job? (store + every setting, names only)"
+   }
+  }
+ }
+}

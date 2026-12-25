@@ -1,0 +1,20 @@
+[
+ {
+  "pr": "store",
+  "opened": 3,
+  "first_review": 6,
+  "merged": 11
+ },
+ {
+  "pr": "api",
+  "opened": 12,
+  "first_review": 16,
+  "merged": 22
+ },
+ {
+  "pr": "docs",
+  "opened": 21,
+  "first_review": 26,
+  "merged": 29
+ }
+]

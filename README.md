@@ -1,2 +1,10 @@
-# cbc-internship-java-backend-l20-starter
-CareerByteCode Java Backend with Spring Boot + AI Internship, Level 20 Master starter (template)
+
+
+## Tags (pull request 3 by Asha)
+Tag any saved item and find items by tag (app/Tags.java):
+
+    Tags.addTag(7, "Urgent");     // -> [urgent]
+    Tags.tagsOf(7);               // -> [urgent]
+    Tags.find("urgent");          // -> [7]
+
+Tags are the same in any case ("Urgent" = "urgent"), at most 10 per item.

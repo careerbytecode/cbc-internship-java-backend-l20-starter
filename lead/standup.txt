@@ -1,0 +1,3 @@
+Arjun: yesterday: started the API. today: addTag. blocked: the store check fails, "Python" and "python" become 2 tags (waiting for Vikram).
+Asha: yesterday: read the task. today: my part of the tags feature. blocked: no.
+Vikram: yesterday: read the task. today: my part of the tags feature. blocked: no.
